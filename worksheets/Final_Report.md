@@ -1,6 +1,6 @@
 # AICS-205 - Final Vulnerability Research and Validation Report
 
-**Student:** [student ID]  **Programme:** ICDFA AICS-205  **Date:** 2026-12-30
+**Student:** JARAFU IJUDIGAL  **Programme:** ICDFA AICS-205  **Date:** 2026-12-30
 
 ## Executive summary
 
@@ -14,7 +14,7 @@ Both were remediated in the supplied hardened mode and retested with identical c
 
 Testing was limited to the supplied synthetic service on `127.0.0.1:8765` and the packaged synthetic code snippets, consistent with `worksheets/Scope_and_Authorisation.md`. The lab VM is a Linode Ubuntu server. Isolation: Linode Cloud Firewall allows inbound TCP 22 only from the student's workstation IP and denies all other inbound traffic (including 8765); UFW mirrors this; SSH is key-only with root login disabled; a non-root `labuser` operates the lab; the service binds `127.0.0.1` only.
 
-Connectivity: from the workstation, `ssh -N -L 8765:127.0.0.1:8765 labuser@<LINODE_IP>`, then `curl http://127.0.0.1:8765/health` returns `{"mode":"baseline","status":"ready","training_only":true}`. Direct access to `<LINODE_IP>:8765` is blocked by the firewall.
+Connectivity: from the workstation, `ssh -N -L 8765:127.0.0.1:8765 labuser@45.79.62.20`, then `curl http://127.0.0.1:8765/health` returns `{"mode":"baseline","status":"ready","training_only":true}`. Direct access to `45.79.62.20:8765` is blocked by the firewall.
 
 Excluded: public domains, third-party systems, credential attacks, external scanners, destructive or high-volume tests. Limitations: the data and service are synthetic; the sample sizes are small; the identity model uses educational lab tokens, not real credentials.
 
@@ -65,8 +65,8 @@ See `worksheets/Findings_Register.csv`.
 
 | Finding | CWE | Description | Impact | Likelihood | Confidence | Remediation | Retest | Owner |
 |---|---|---|---|---|---|---|---|---|
-| F-01 | CWE-862 | Missing access check on `/report?case=2` | High — restricted case data disclosed | High — unauthenticated read | High — reproduced directly | Enforce per-case authorisation; real authn/authz in production | Hardened: 403/403/200 — PASS | Student |
-| F-02 | CWE-20 | Missing bounds on `/quote?units` | High — invalid quotes, logic abuse | High | High — reproduced directly | Validate integer 1–50 before calculation | Hardened: 400/400 — PASS | Student |
+| F-01 | CWE-862 | Missing access check on `/report?case=2` | High — restricted case data disclosed | High — unauthenticated read | High — reproduced directly | Enforce per-case authorisation; real authn/authz in production | Hardened: 403/403/200 — PASS | JARAFU IJUDIGAL |
+| F-02 | CWE-20 | Missing bounds on `/quote?units` | High — invalid quotes, logic abuse | High | High — reproduced directly | Validate integer 1–50 before calculation | Hardened: 400/400 — PASS | JARAFU IJUDIGAL |
 
 ## Reproducibility and academic integrity
 
