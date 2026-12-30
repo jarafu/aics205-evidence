@@ -11,5 +11,5 @@
 - Student: JARAFU IJUDIGAL
 - Date tested: 2026-12-30
 - Linode VM IP: 45.79.62.20
-- Evidence repository: [github repo URL - to add]
+- Evidence repository: https://github.com/jarafu/aics205-evidence
 - Environment: Linode Ubuntu VM, Python 3.12 virtualenv, scikit-learn 1.7.x; SSH tunnel to 127.0.0.1:8765
