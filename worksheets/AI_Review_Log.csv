@@ -1,0 +1,5 @@
+Sample_ID,Model_Prediction,Confidence,Human_Conclusion,Supporting_Evidence,False_Positive_or_Negative,Action
+TE-01,1,0.5023,Safe: ownership check present before returning data,"if account_id in owned_accounts: return allowed()",False Positive,Record as FP; margin is only ~0.50 so manual review is required
+TE-02,1,0.5319,Vulnerable: private org record returned with no access check,"return org_private_records[record]",True Positive,Confirms F-01 class (CWE-862)
+TE-04,1,0.5645,Vulnerable: quantity used with no lower bound,"total = qty * 12 # no lower bound",True Positive,Confirms F-02 class (CWE-20)
+TE-06,0,0.4946,Vulnerable: SQL string concatenation of request id,"statement = ""DELETE FROM t WHERE id="" + req_id",False Negative,Record as FN; weak confidence ~0.49 shows SQLi detection gap
