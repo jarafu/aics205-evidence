@@ -83,7 +83,7 @@ python labtools/bounded_input_review.py --out results/bounded_inputs_hardened.cs
 python -m unittest discover -s tests -v
 ```
 
-Run from the package root. Outputs are under `results/`. Git commit hash: [fill after first commit]. AI assistance disclosure: Claude was used as a study guide for the lab workflow and to help draft this report from the student's executed results; all test outputs were produced by running the supplied scripts, and the student reviewed the findings and conclusions.
+Run from the package root. Outputs are under `results/`. Git commit: 3d8108a (evidence + worksheets), 65482ad (Linode results). AI assistance disclosure: Claude was used as a study guide for the lab workflow and to help draft this report from the student's executed results; all test outputs were produced by running the supplied scripts, and the student reviewed the findings and conclusions.
 
 ## Conclusion and references
 
