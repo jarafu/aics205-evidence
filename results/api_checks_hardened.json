@@ -1,0 +1,102 @@
+{
+  "mode": "hardened",
+  "tests": [
+    {
+      "test": "health",
+      "expected": 200,
+      "observed": 200,
+      "pass": true,
+      "response": {
+        "mode": "hardened",
+        "status": "ready",
+        "training_only": true
+      }
+    },
+    {
+      "test": "viewer_public",
+      "expected": 200,
+      "observed": 200,
+      "pass": true,
+      "response": {
+        "case": 1,
+        "description": "Fictional approved training case",
+        "owner": "learner"
+      }
+    },
+    {
+      "test": "viewer_restricted",
+      "expected": 403,
+      "observed": 403,
+      "pass": true,
+      "response": {
+        "error": "restricted case"
+      }
+    },
+    {
+      "test": "no_token_restricted",
+      "expected": 403,
+      "observed": 403,
+      "pass": true,
+      "response": {
+        "error": "restricted case"
+      }
+    },
+    {
+      "test": "owner_restricted",
+      "expected": 200,
+      "observed": 200,
+      "pass": true,
+      "response": {
+        "case": 2,
+        "description": "Fictional restricted case data",
+        "owner": "research-team"
+      }
+    },
+    {
+      "test": "quote_normal",
+      "expected": 200,
+      "observed": 200,
+      "pass": true,
+      "response": {
+        "sample_quote": 25,
+        "units": 5
+      }
+    },
+    {
+      "test": "quote_negative",
+      "expected": 400,
+      "observed": 400,
+      "pass": true,
+      "response": {
+        "error": "units outside allowed range 1-50"
+      }
+    },
+    {
+      "test": "quote_zero",
+      "expected": 400,
+      "observed": 400,
+      "pass": true,
+      "response": {
+        "error": "units outside allowed range 1-50"
+      }
+    },
+    {
+      "test": "quote_high",
+      "expected": 400,
+      "observed": 400,
+      "pass": true,
+      "response": {
+        "error": "units outside allowed range 1-50"
+      }
+    },
+    {
+      "test": "quote_text",
+      "expected": 400,
+      "observed": 400,
+      "pass": true,
+      "response": {
+        "error": "units must be an integer"
+      }
+    }
+  ]
+}

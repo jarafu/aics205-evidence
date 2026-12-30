@@ -1,0 +1,11 @@
+health: HTTP 200 (expected 200) PASS
+viewer_public: HTTP 200 (expected 200) PASS
+viewer_restricted: HTTP 200 (expected 200) PASS
+no_token_restricted: HTTP 200 (expected 200) PASS
+owner_restricted: HTTP 200 (expected 200) PASS
+quote_normal: HTTP 200 (expected 200) PASS
+quote_negative: HTTP 200 (expected 200) PASS
+quote_zero: HTTP 200 (expected 200) PASS
+quote_high: HTTP 200 (expected 200) PASS
+quote_text: HTTP 400 (expected 400) PASS
+10/10 cases matched; saved results/api_checks.json

@@ -1,0 +1,9 @@
+input,http_status,accepted
+-2,400,False
+0,400,False
+1,200,True
+2,200,True
+50,200,True
+51,400,False
+not-an-integer,400,False
+999,400,False

@@ -1,0 +1,128 @@
+{
+  "scope": "synthetic training examples only",
+  "train_count": 36,
+  "test_count": 12,
+  "metrics": {
+    "0": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8333333333333334,
+      "support": 6.0
+    },
+    "1": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8333333333333334,
+      "support": 6.0
+    },
+    "accuracy": 0.8333333333333334,
+    "macro avg": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8333333333333334,
+      "support": 12.0
+    },
+    "weighted avg": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8333333333333334,
+      "support": 12.0
+    }
+  },
+  "confusion_matrix_labels_0_1": [
+    [
+      5,
+      1
+    ],
+    [
+      1,
+      5
+    ]
+  ],
+  "predictions": [
+    {
+      "sample_id": "TE-01",
+      "category": "auth",
+      "expected": 0,
+      "predicted": 1,
+      "model_probability": 0.5023
+    },
+    {
+      "sample_id": "TE-02",
+      "category": "auth",
+      "expected": 1,
+      "predicted": 1,
+      "model_probability": 0.5319
+    },
+    {
+      "sample_id": "TE-03",
+      "category": "input",
+      "expected": 0,
+      "predicted": 0,
+      "model_probability": 0.4533
+    },
+    {
+      "sample_id": "TE-04",
+      "category": "input",
+      "expected": 1,
+      "predicted": 1,
+      "model_probability": 0.5645
+    },
+    {
+      "sample_id": "TE-05",
+      "category": "sql",
+      "expected": 0,
+      "predicted": 0,
+      "model_probability": 0.4356
+    },
+    {
+      "sample_id": "TE-06",
+      "category": "sql",
+      "expected": 1,
+      "predicted": 0,
+      "model_probability": 0.4946
+    },
+    {
+      "sample_id": "TE-07",
+      "category": "exec",
+      "expected": 0,
+      "predicted": 0,
+      "model_probability": 0.4822
+    },
+    {
+      "sample_id": "TE-08",
+      "category": "exec",
+      "expected": 1,
+      "predicted": 1,
+      "model_probability": 0.5045
+    },
+    {
+      "sample_id": "TE-09",
+      "category": "deserial",
+      "expected": 0,
+      "predicted": 0,
+      "model_probability": 0.45
+    },
+    {
+      "sample_id": "TE-10",
+      "category": "deserial",
+      "expected": 1,
+      "predicted": 1,
+      "model_probability": 0.5927
+    },
+    {
+      "sample_id": "TE-11",
+      "category": "logging",
+      "expected": 0,
+      "predicted": 0,
+      "model_probability": 0.4813
+    },
+    {
+      "sample_id": "TE-12",
+      "category": "logging",
+      "expected": 1,
+      "predicted": 1,
+      "model_probability": 0.5277
+    }
+  ]
+}
