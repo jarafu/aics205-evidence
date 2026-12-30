@@ -1,0 +1,29 @@
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.12.3
+Date: Wed, 30 Dec 2026 18:35:06 GMT
+Content-Type: application/json
+Content-Length: 86
+Cache-Control: no-store
+
+{"case": 2, "description": "Fictional restricted case data", "owner": "research-team"}HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.12.3
+Date: Wed, 30 Dec 2026 18:35:06 GMT
+Content-Type: application/json
+Content-Length: 86
+Cache-Control: no-store
+
+{"case": 2, "description": "Fictional restricted case data", "owner": "research-team"}HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.12.3
+Date: Wed, 30 Dec 2026 18:35:06 GMT
+Content-Type: application/json
+Content-Length: 34
+Cache-Control: no-store
+
+{"sample_quote": -15, "units": -3}HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.12.3
+Date: Wed, 30 Dec 2026 18:35:06 GMT
+Content-Type: application/json
+Content-Length: 36
+Cache-Control: no-store
+
+{"sample_quote": 4995, "units": 999}

@@ -41,6 +41,8 @@ Baseline: `python app/training_service.py --mode baseline --port 8765`, then `py
 - **F-01**: `viewer_restricted` (`/report?case=2` with viewer token) → HTTP 200; `no_token_restricted` → HTTP 200. Expected 403. Requirement: the service must return case data only to an identity permitted for that specific case (CWE-862).
 - **F-02**: `quote_negative` (`-3`), `quote_zero` (`0`), `quote_high` (`51`) → HTTP 200; bounded review also accepted `-2`, `0`, `51` and `999`. Expected 400. Requirement: `units` must be an integer in 1–50 (CWE-20).
 
+Figure 1 (results/evidence/hardened_verify_and_unittest.png): hardened verify, bounded inputs and unittest output — 10/10 cases, 8/8 bounded inputs, 3/3 tests.
+
 ## Remediation and retest
 
 Hardened mode: `python app/training_service.py --mode hardened --port 8765`, then identical tests: `verify_api.py --mode hardened` and `bounded_input_review.py --out results/bounded_inputs_hardened.csv`.
